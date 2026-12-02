@@ -35,9 +35,9 @@ brincadeira 😄 — obrigado por visitar meu perfil! Se quiser trocar uma ideia
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/edioilha/edioilha/blob/output/github-snake-dark.svg?raw=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/edioilha/edioilha/blob/output/github-snake.svg?raw=true" />
-    <img alt="github contribution snake" src="https://github.com/edioilha/edioilha/blob/output/github-snake-dark.svg?raw=true" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/edioilha/edioilha/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/edioilha/edioilha/output/github-snake.svg" />
+    <img alt="github contribution snake" src="https://raw.githubusercontent.com/edioilha/edioilha/output/github-snake-dark.svg" width="100%" />
   </picture>
 </p>
 
