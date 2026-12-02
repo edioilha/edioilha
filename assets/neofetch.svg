@@ -1,6 +1,6 @@
-<svg width="860" height="262" viewBox="0 0 860 262" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="edioilha neofetch card">
+<svg width="860" height="282" viewBox="0 0 860 282" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="edioilha neofetch card">
   <defs>
-    <linearGradient id="neoBg" x1="0" y1="0" x2="860" y2="262" gradientUnits="userSpaceOnUse">
+    <linearGradient id="neoBg" x1="0" y1="0" x2="860" y2="282" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#070d09"/>
       <stop offset="100%" stop-color="#0a140e"/>
     </linearGradient>
@@ -16,7 +16,7 @@
   </defs>
 
   <!-- Card frame -->
-  <rect x="1" y="1" width="858" height="260" rx="12" fill="url(#neoBg)" stroke="#1b432c" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="280" rx="12" fill="url(#neoBg)" stroke="#1b432c" stroke-width="1.5"/>
 
   <!-- Terminal title bar -->
   <path d="M1 13C1 6.37258 6.37258 1 13 1H847C853.627 1 859 6.37258 859 13V30H1V13Z" fill="#101b14"/>
@@ -27,7 +27,7 @@
   <text x="430" y="19.5" text-anchor="middle" fill="#6ea680" font-size="11.5" class="mono">neofetch --user edioilha</text>
 
   <!-- Left Retro CRT Monitor Vector Art -->
-  <g transform="translate(34, 62)">
+  <g transform="translate(34, 72)">
     <!-- Monitor casing -->
     <rect x="8" y="4" width="154" height="114" rx="12" fill="#0d1e14" stroke="#00e676" stroke-width="1.8"/>
     <!-- Screen -->
@@ -49,16 +49,17 @@
     <text x="0" y="0"><tspan class="k">visitor</tspan><tspan class="dim">@</tspan><tspan class="k">github</tspan></text>
     <line x1="0" y1="10" x2="590" y2="10" stroke="#1f4730" stroke-width="1"/>
 
-    <text x="0" y="34"><tspan class="k">OS:</tspan><tspan x="108" class="v">Linux (e um Windows quando precisa)</tspan></text>
-    <text x="0" y="57"><tspan class="k">Location:</tspan><tspan x="108" class="v">Rio Grande do Sul, Brasil</tspan></text>
-    <text x="0" y="80"><tspan class="k">Uptime:</tspan><tspan x="108" class="v">17+ anos resolvendo "mas ontem funcionava"</tspan></text>
-    <text x="0" y="103"><tspan class="k">Habitat:</tspan><tspan x="108" class="v">Terminal · Redes · Servidores · Labs</tspan></text>
-    <text x="0" y="126"><tspan class="k">Side Quests:</tspan><tspan x="108" class="v">Linux profundo · Cibersegurança · IA</tspan></text>
-    <text x="0" y="149"><tspan class="k">Motto:</tspan><tspan x="108" class="it">"Não foi DNS... ok, era DNS."</tspan></text>
+    <text x="0" y="34"><tspan class="k">OS:</tspan><tspan x="108" class="v">Linux para servers · macOS para uso e trabalho</tspan></text>
+    <text x="0" y="53"><tspan x="108" class="v">e Windows quando precisa</tspan></text>
+    <text x="0" y="77"><tspan class="k">Location:</tspan><tspan x="108" class="v">Rio Grande do Sul, Brasil</tspan></text>
+    <text x="0" y="100"><tspan class="k">Uptime:</tspan><tspan x="108" class="v">17+ anos resolvendo "mas ontem funcionava"</tspan></text>
+    <text x="0" y="123"><tspan class="k">Habitat:</tspan><tspan x="108" class="v">Terminal · Redes · Servidores · Labs</tspan></text>
+    <text x="0" y="146"><tspan class="k">Side Quests:</tspan><tspan x="108" class="v">Linux profundo · Cibersegurança · IA</tspan></text>
+    <text x="0" y="169"><tspan class="k">Motto:</tspan><tspan x="108" class="it">"Não foi DNS... ok, era DNS."</tspan></text>
   </g>
 
-  <!-- Classic Neofetch Palette Swatches (plenty of spacing below Motto) -->
-  <g transform="translate(232, 232)">
+  <!-- Classic Neofetch Palette Swatches -->
+  <g transform="translate(232, 252)">
     <rect x="0" y="0" width="26" height="10" rx="2" fill="#0d2617"/>
     <rect x="32" y="0" width="26" height="10" rx="2" fill="#0e4429"/>
     <rect x="64" y="0" width="26" height="10" rx="2" fill="#006d32"/>
