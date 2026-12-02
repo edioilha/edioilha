@@ -49,7 +49,7 @@
     <text x="0" y="0"><tspan class="k">visitor</tspan><tspan class="dim">@</tspan><tspan class="k">github</tspan></text>
     <line x1="0" y1="10" x2="590" y2="10" stroke="#1f4730" stroke-width="1"/>
 
-    <text x="0" y="34"><tspan class="k">OS:</tspan><tspan x="108" class="v">Linux para servers · macOS para uso e trabalho</tspan></text>
+    <text x="0" y="34"><tspan class="k">OS:</tspan><tspan x="108" class="v">Linux servers · macOS uso pessoal e trabalho</tspan></text>
     <text x="0" y="53"><tspan x="108" class="v">e Windows quando precisa</tspan></text>
     <text x="0" y="77"><tspan class="k">Location:</tspan><tspan x="108" class="v">Rio Grande do Sul, Brasil</tspan></text>
     <text x="0" y="100"><tspan class="k">Uptime:</tspan><tspan x="108" class="v">17+ anos resolvendo "mas ontem funcionava"</tspan></text>
